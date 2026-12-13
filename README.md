@@ -29,3 +29,15 @@ gcc -Wall -o lab_c.exe main.c -lm
 gcc -Wall -o lab2_string/lab2.exe lab2_string/main.c
 ./lab2_string/lab2.exe
 ```
+
+---
+
+# Лабораторна робота 3: зв'язаний список (`lab3_linked_list/`)
+
+Програма зберігає інформацію про серію книг про Гаррі Поттера в однозв'язному списку
+(назва, ціна, кількість сторінок, мова, вага, рік видання), виводить її таблицею і підраховує підсумки.
+
+```bash
+gcc -Wall -o lab3_linked_list/lab3.exe lab3_linked_list/main.c
+./lab3_linked_list/lab3.exe
+```
